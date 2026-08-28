@@ -70,14 +70,14 @@
         @endfeature
     </div>
 
-    {{-- Kontrol untuk mengaktifkan/mematikan card 2 --}}
-    @feature('test-card')
+    <!-- {{-- Kontrol untuk mengaktifkan/mematikan card 2 --}} -->
+    <!-- @feature('test-card')
         <form method="POST" action="/flags/test-card/deactivate">@csrf<button class="btn-off"><i data-lucide="power-off"></i>Deactivate test-card</button></form>
     @else
         <form method="POST" action="/flags/test-card/activate">@csrf<button class="btn-on"><i data-lucide="power"></i>Aktifkan Card 2 (test-card)</button></form>
-    @endfeature
+    @endfeature -->
 
-    <div class="tip">
+    <!-- <div class="tip">
         <i data-lucide="terminal"></i>
         <span>
             <b>Aktivasi via SSH/server (tanpa browser):</b><br>
@@ -85,7 +85,7 @@
             <code>Feature::activateForEveryone('test-card');</code> — refresh halaman ini dan card kanan akan muncul.
             Untuk mematikan: <code>Feature::deactivateForEveryone('test-card');</code>
         </span>
-    </div>
+    </div> -->
 </div>
 <script>lucide.createIcons();</script>
 </body>
