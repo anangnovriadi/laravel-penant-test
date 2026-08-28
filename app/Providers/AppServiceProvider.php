@@ -2,7 +2,6 @@
 
 namespace App\Providers;
 
-use Illuminate\Support\Facades\Route;
 use Illuminate\Support\ServiceProvider;
 use Laravel\Pennant\Feature;
 
@@ -23,5 +22,8 @@ class AppServiceProvider extends ServiceProvider
 
         // Lottery - aktif untuk 50% visitor secara acak
         Feature::define('new-dashboard', fn (): \Illuminate\Support\Lottery => \Illuminate\Support\Lottery::odds(0.5));
+
+        // Flag untuk halaman /test - card kedua tersembunyi sampai flag diaktifkan
+        Feature::define('test-card', false);
     }
 }

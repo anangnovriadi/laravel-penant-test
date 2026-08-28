@@ -13,14 +13,18 @@ Route::get('/', function () {
     return view('demo', ['flags' => $flags, 'dark' => (bool) Feature::value('dark-mode')]);
 });
 
+Route::get('/test', function () {
+    return view('test');
+});
+
 Route::post('/flags/{name}/activate', function (string $name) {
     Feature::activateForEveryone($name);
-    return redirect('/');
+    return redirect()->back();
 })->where('name', '[a-z0-9-]+');
 
 Route::post('/flags/{name}/deactivate', function (string $name) {
     Feature::deactivateForEveryone($name);
-    return redirect('/');
+    return redirect()->back();
 })->where('name', '[a-z0-9-]+');
 
 Route::post('/flags/reset', function () {
