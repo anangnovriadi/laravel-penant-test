@@ -19,7 +19,7 @@ class AppServiceProvider extends ServiceProvider
         Feature::define('dark-mode', false);
 
         // Rich value - flag yang menyimpan string, bukan boolean
-        Feature::define('announcement', 'Selamat datang di demo Laravel Pennant! 🎉');
+        Feature::define('announcement', 'Selamat datang di demo Laravel Pennant!');
 
         // Lottery - aktif untuk 50% visitor secara acak
         Feature::define('new-dashboard', fn (): \Illuminate\Support\Lottery => \Illuminate\Support\Lottery::odds(0.5));
